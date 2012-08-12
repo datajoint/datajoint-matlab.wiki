@@ -1,10 +1,10 @@
-DataJoint for MATLAB is a high-level programming interface to MySQL databases. It was designed by Dimitri Yatsenko in [Andreas Tolias' Lab](http://toliaslab.org) for the distributed processing and management of large volumes of data in a science lab. DataJoint is built on the foundation of the relational data model and prescribes a consistent method for organizing, populating, and querying data.
+DataJoint for MATLAB is a high-level programming interface to relational databases. It was designed by Dimitri Yatsenko in [Andreas Tolias' Lab](http://toliaslab.org) for the distributed processing and management of large volumes of data in a science lab. DataJoint is built on the foundation of the relational data model and prescribes a consistent method for organizing, populating, and querying data.
 
-The primary repository is currently hosted on [google code](http://code.google.com/p/datajoint/).
+The primary repository is currently hosted on [google code](http://code.google.com/p/datajoint/). Future versions will be posted here.
 
 # License
 DataJoint is free software distributed under the [MIT License](http://opensource.org/licenses/mit-license.php/). We also request that any use of DataJoint leading to a publication will be acknowledged in the publication.
 
 # Requirements
 * MATLAB R2009a or higher.
-* [mYm library](https://github.com/dimitri-yatsenko/mym) used as the low-level MySQL API.
+* [mYm library](https://github.com/dimitri-yatsenko/mym) used as the low-level MySQL API.  The original project is at [sourceforge](http://sourceforge.net/projects/mym/) and at [Matlab Central](http://www.mathworks.com/matlabcentral/linkexchange/links/1313-mysql-connector-mym).
