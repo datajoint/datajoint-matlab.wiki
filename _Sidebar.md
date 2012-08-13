@@ -6,7 +6,7 @@
 * [[Set up MySQL server]]
 * [[Create DataJoint schemas]]
 
-## [[Data Definition]]
+## Data definition
 * [[Define base relvars]]
 * [[Table tiers]]
 * [[Table declaration]]
@@ -18,20 +18,17 @@
 * [[Dropping tables]]
 * [[Modifying tables]]
 
-## [[Relational Algebra]]
-* [[Relational operators]]
-* [[restrict, semijoin, and antijoin]] 
-* [[Join]]
-* [[Project, rename, extend, and aggregate]]
-* [[Union]]
+## Relational algebra
+* [[restrict, semijoin, antijoin, and union]] 
+* [[join]]
+* [[project, rename, extend, and aggregate]]
 
-## [[Fetching data]]
+## Retrieving and deleting data
 * [[fetch, fetch1, and fetchn]]
-* [[optimizing queries]]
+* [[query optimization]]
+* [[deleting data]]
 
-## [[Deleting data]]
-
-## Automatic population
+## Computing 
 * [[Populating computed data]]
 * [[The populate relation]]
 * [[Referential integrity]]
