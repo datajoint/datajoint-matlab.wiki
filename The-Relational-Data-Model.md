@@ -25,14 +25,14 @@ Starting with a _base relvar_ expressing the complete contents of a given  _tabl
 ### matching tuples
 The key concept at the foundation of data manipulations in the relational model is _tuple matching_.  Two tuples match if their identically named attributes contain equal values.  
 
-Thus one tuple may be used to address a group of  other matching tuples in a relation (see [RelationalOperators]). Two tuples may be merged into one if they match, but not otherwise. The _join_ of two relations is the set of all possible merged pairs from the two original relations.
+Thus one tuple may be used to address a group of  other matching tuples in a relation (e.g. see [[restrict, semijoin, antijoin, and union]]). Two tuples may be merged into one if they match, but not otherwise. The _join_ of two relations is the set of all possible merged pairs from the two original relations.
 
-### primary key
-In DataJoint, each relation must have exactly one _primary key_, i.e. a subset of its attributes that are designated to uniquely identify any tuple in the relation. No two tuples in the same relation can have the same combination of values in their primary key fields.  To uniquely identify a tuple in the relation, one must provide the values of the primary key fields as a matching tuple.
+### primary keys
+In DataJoint, each relation has one _primary key_ comprising a subset of its attributes that are designated to uniquely identify any tuple in the relation. No two tuples in the same relation can have the same combination of values in their primary key fields.  To uniquely identify a tuple in the relation, one must provide the values of the primary key fields as a matching tuple.
 
-Learn more about primary keys in [PrimaryKeys]
+Learn more in [[primary keys]].
 
-### foreign key
+### foreign keys
 A base relation may have one or more _foreign keys_, i.e. a subset of its attributes that correspond to the primary key of another, _referenced_ base relation. The database will enforce _referential constraints_: a base relation cannot contain a tuple whose foreign key value does not match the primary key value of a tuple in the referenced relation. 
 
-Learn more on foreign keys in [FunctionalDependencies]
+Learn more in [[foreign keys]]
