@@ -4,6 +4,7 @@
 
 ## Setting up
 * [[Set up MySQL server]]
+* [[Download the DataJoint library]]
 * [[Create DataJoint schemas]]
 
 ## Data definition
