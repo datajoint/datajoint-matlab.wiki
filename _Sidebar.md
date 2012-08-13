@@ -1,25 +1,29 @@
 ## Overview
-* [[The Relational Data Model]]
-* [[How is DataJoint different?]]
+* [[the relational data model]]
+* [[how is datajoint different?]]
 
 ## Setting up
-* [[Set up MySQL server]]
-* [[Download the DataJoint library]]
-* [[Create DataJoint schemas]]
+* [[set up MySQL server]]
+* [[download the DataJoint library]]
+* [[create DataJoint schemas]]
 
 ## Data definition
-* [[Define base relvars]]
-* [[Table tiers]]
-* [[Table declaration]]
-* [[Primary keys]]
-* [[Datatypes]]
-* [[Foreign keys]]
-* [[Subtables]]
-* [[Visualization]]
-* [[Dropping tables]]
-* [[Modifying tables]]
+* [[base relvars]]
+* [[table declaration]]
+* [[table tiers]]
+* [[datatypes]]
+* [[primary keys]]
+* [[foreign keys]]
+* [[subtables]]
+* [[entity relationship diagram]]
+* [[dropping tables]]
+* [[modifying tables]]
 
-## Relational algebra
+## Data entry
+* [[entering data from MATLAB]]
+* [[entering data from other software]]
+
+## Relational operators
 * [[base relations]]
 * [[restrict, semijoin, antijoin, and union]] 
 * [[join]]
@@ -31,8 +35,13 @@
 * [[query optimization]]
 
 ## Computing 
-* [[Populating computed data]]
-* [[The populate relation]]
-* [[Referential integrity]]
-* [[Transactions]]
-* [[Distributed processing]]
+* [[populating computed data]]
+* [[the populate relation]]
+* [[referential integrity]]
+* [[transactions]]
+* [[distributed processing]]
+
+## Examples
+* [[schema "common"]]
+* [[schema "two_photon"]]
+* [[schema "optical"]]
