@@ -19,14 +19,15 @@
 * [[Modifying tables]]
 
 ## Relational algebra
+* [[base relations]]
 * [[restrict, semijoin, antijoin, and union]] 
 * [[join]]
 * [[project, rename, extend, and aggregate]]
 
 ## Retrieving and deleting data
-* [[fetching data into MATLAB's workspace]]
-* [[query optimization]]
+* [[fetching data into the MATLAB workspace]]
 * [[deleting data]]
+* [[query optimization]]
 
 ## Computing 
 * [[Populating computed data]]
