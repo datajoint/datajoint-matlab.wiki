@@ -2,6 +2,7 @@
 
 Invented by IBM researcher [Edgar F. Codd](http://en.wikipedia.org/wiki/Edgar_F._Codd) in 1969, (E. F. Codd. "A relational model of data for large shared data banks." _Communications of the ACM_, 13(*6*):387, 1970) the [relational model](http://en.wikipedia.org/wiki/Relational_model) for databases steadily replaced the earlier hierarchical and network models and has become the de facto standard for mainstream databases today, supporting banking transactions, airfare bookings, and data-intensive websites such as Facebook, Google, Wikipedia, and YouTube, to pick but a few examples.  Modern relational database management systems  execute fast, precise, and flexible data queries and preclude inconsistencies arising from simultaneous or interrupted manipulations by multiple users. Interactions with a relational database are performed in a query language such as [SQL](http://en.wikipedia.org/wiki/SQL SQL). 
 
+## Basic concepts
 The following is a very brief informal introduction to  the relational data model as implemented by DataJoint.
 
 ### attributes and tuples
