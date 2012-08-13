@@ -24,7 +24,7 @@
 * [[project, rename, extend, and aggregate]]
 
 ## Retrieving and deleting data
-* [[fetch, fetch1, and fetchn]]
+* [[fetching data into MATLAB's workspace]]
 * [[query optimization]]
 * [[deleting data]]
 
