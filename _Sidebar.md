@@ -44,4 +44,5 @@
 ## Examples
 * [[schema "common"]]
 * [[schema "two_photon"]]
+* [[schema "psy"]]
 * [[schema "optical"]]
