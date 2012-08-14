@@ -67,7 +67,7 @@ last_flip_count             : int unsigned                  # the last flip numb
 trial_ts=CURRENT_TIMESTAMP  : timestamp                     # automatic
 %}
 ```
-The corresponding MySQL command that DataJoint generates automatically upon the first use of the the class `psy.Trial` is 
+The corresponding MySQL command that DataJoint generates automatically upon the first use of the class `psy.Trial` is 
 ```sql
  CREATE TABLE `trial` (
   `animal_id` int(11) NOT NULL COMMENT 'id (internal to database)',
@@ -99,15 +99,15 @@ DataJoint provides a job reservations process to enable [[distributed processing
 ## Cons
 
 ### DataJoint is not a general-purpose interface
-DataJoint is designed for the sole purpose of providing a robust and intuitive data model for scientific data processing chains. As such it does not reproduce all the features and capability of SQL. To achieve its strict adherence to the relational data model, its expressive power and simplicity, DataJoint imposes some limitations and conventions. This is done intentionally to avoid dangerous usage of SQL and to make the data model logically sound.
+DataJoint is designed for the sole purpose of providing a robust and intuitive data model for scientific data processing chains. As such it does not reproduce all the features and capabilities of SQL. To achieve its strict adherence to the relational data model, its expressive power and simplicity, DataJoint imposes some limitations and conventions. This is done intentionally to avoid dangerous usage of SQL and to make the data model logically sound.
 
 Here are some examples of such conventions and limitations:
 
 DataJoint does not allow updating an individual attribute value in a given tuple (SQL's UPDATE command): all data manipulations are done by inserting or deleting whole tuples. This is done for good reason since referential constraints ([[foreign keys]]) only enforce data dependencies between tuples but not between individual attributes.
 
-DataJoint limits some operators to enforce clarity. For example, its projection operator does not allow projecting out any of the primary key attributes. This ensures that the the result of the projection operator has the same cardinality as the original relation (the same number of rows). If the user really intends to produce a relation with a different primary key, she must explicitly declare such a relation in the form of a [base relvar](base relvars). Again, this is not a real limitation but a specific prescription of how things should be done in a uniform manner.
+DataJoint limits some operators to enforce clarity. For example, its projection operator does not allow projecting out any of the primary key attributes. This ensures that the result of the projection operator has the same cardinality as the original relation (the same number of rows). If the user really intends to produce a relation with a different primary key, she must explicitly declare such a relation in the form of a [base relvar](base relvars). Again, this is not a real limitation but a specific prescription of how things should be done in a uniform manner.
 
-In DataJoint, all [[foreign keys]] between tables are formed between identically named fields. This convention allows easy specification of functional dependencies and easy relational [[join]] operators. In a large schema, this may lead to long composite [[primary keys]] in tables that are low in the dependency hierarchy, but MySQL handles these with ease.  This convention is particularly important in DataJoint because it allows tables across the database or databases to be logically linked without having to follow the path of all the intermediate dependencies.
+In DataJoint, all [[foreign keys]] between tables are formed between identically named fields. This convention allows easy specification of functional dependencies and easy relational [[join]] operators. It also allows to replace the many forms of the join operator in other language with a single natural [[join]] operator. In a large schema, this convention may lead to long composite [[primary keys]] in tables that are low in the dependency hierarchy, but MySQL handles these with ease.  This convention is particularly important in DataJoint because it allows tables across the database or multiple databases to be logically linked without having to follow the path of intermediate dependencies. 
 
 Still, for advanced users can issue SQL query directly from the MATLAB command line, e.g:
 ```matlab
