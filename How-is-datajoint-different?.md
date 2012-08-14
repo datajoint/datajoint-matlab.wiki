@@ -57,14 +57,13 @@ For example, the class [psy.Trial](https://github.com/dimitri-yatsenko/dj-schema
 ```
 %{
 psy.Trial (manual) # visual stimulus trial
-
 -> psy.Session
-trial_idx       : int                   # trial index within sessions
+trial_idx       : int         # trial index within sessions
 ---
 -> psy.Condition
-flip_times                  : mediumblob                    # (s) row array of flip times
-last_flip_count             : int unsigned                  # the last flip number in this trial
-trial_ts=CURRENT_TIMESTAMP  : timestamp                     # automatic
+flip_times                  : mediumblob          # (s) row array of flip times
+last_flip_count             : int unsigned        # the last flip number in this trial
+trial_ts=CURRENT_TIMESTAMP  : timestamp           # automatic
 %}
 ```
 The corresponding MySQL command that DataJoint generates automatically upon the first use of the class `psy.Trial` is 
