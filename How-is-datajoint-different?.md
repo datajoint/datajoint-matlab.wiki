@@ -6,7 +6,7 @@ This page is written to help one decide if DataJoint is the right tool for you.
 ## Pros
 
 ### Designed for busy scientists
-DataJoint is designed to enable non-database programmers to organize their data in the rigorous framework of the relational data model. All data definition and manipulation tasks are performed from MATLAB using MATLAB language constructs.
+DataJoint is designed to enable non-database programmers to organize their expansive data in the rigorous framework of the relational data model. All data definition and manipulation tasks are performed from MATLAB using MATLAB language constructs.
 
 ### Object-relational mapping
 DataJoint associates each table in the database with a MATLAB class. Users manipulate data by invoking the MATLAB classes that encapsulate the corresponding tables. 
@@ -103,7 +103,7 @@ Here are some examples of such conventions and limitations:
 
 DataJoint does not allow updating an individual attribute value in a given tuple (SQL's UPDATE command): all data manipulations are done by inserting or deleting whole tuples. This is done for good reason since referential constraints ([[foreign keys]]) only enforce data dependencies between tuples but not between individual attributes.
 
-DataJoint limits some operators to enforce clarity. For example, its projection operator does not allow projecting out any of the primary key attributes. This ensures that the the result of the projection operator has the same cardinality as the original relation (the same number of rows). If the user really intends to produce a relation with a different primary key, she must explicitly declare such a relation in the form of [[base relvar]]. Again, this limitation is intended for extra clarity without taking away any real capabilities.
+DataJoint limits some operators to enforce clarity. For example, its projection operator does not allow projecting out any of the primary key attributes. This ensures that the the result of the projection operator has the same cardinality as the original relation (the same number of rows). If the user really intends to produce a relation with a different primary key, she must explicitly declare such a relation in the form of a [base relvar](base relvars). Again, this is not a real limitation but a specific prescription of how things should be done in a uniform manner.
 
 In DataJoint, all [[foreign keys]] between tables are formed between identically named fields. This convention allows easy specification of functional dependencies and easy relational [[join]] operators. In a large schema, this may lead to long composite [[primary keys]] in tables that are low in the dependency hierarchy, but MySQL handles these with ease.  This convention is particularly important in DataJoint because it allows tables across the database or databases to be logically linked without having to follow the path of all the intermediate dependencies.
 
