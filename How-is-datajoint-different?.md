@@ -8,6 +8,8 @@ This page is written to help you decide if DataJoint is the right tool for your 
 ### Designed for busy scientists
 DataJoint is designed to enable non-database programmers to organize their expansive data in the rigorous framework of the relational data model. All data definition and manipulation tasks are performed from MATLAB using MATLAB language constructs.
 
+That said, even experienced database programmers may accelerate their development and improve their data organization using DataJoint.
+
 ### Object-relational mapping
 DataJoint associates each table in the database with a MATLAB class. Users manipulate data by invoking the MATLAB classes that encapsulate the corresponding tables. 
 
