@@ -1,6 +1,8 @@
 ## Motivation
 DataJoint was developed by Dimitri Yatsenko in Andreas Tolias' lab at Baylor College of Medicine beginning in October 2009 to process massive amounts of data resulting from neuroscience experiments. DataJoint was inspired in part by an earlier database tool in the lab called Steinbruch developed by Alex Ecker and Philipp Berens. For its logical rigor, DataJoint adheres faithfully to [[the relational data model]].
 
+This page is written to help one decide if DataJoint is the right tool for you.
+
 ## Pros
 
 ### Designed for busy scientists
