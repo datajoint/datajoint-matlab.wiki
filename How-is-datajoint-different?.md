@@ -54,7 +54,7 @@ DataJoint provides its own syntax for creating tables directly from MATLAB code.
 For example, the class [psy.Trial](https://github.com/dimitri-yatsenko/dj-schema-psy/blob/master/Trial.m) in the example [[schema "psy"]] contains the table definition describing visual stimulus trials:
 ```
 %{
-psy.Trial (manual) # my newest table
+psy.Trial (manual) # visual stimulus trial
 
 -> psy.Session
 trial_idx       : int                   # trial index within sessions
@@ -81,7 +81,7 @@ The corresponding MySQL command that DataJoint generates automatically upon the 
       REFERENCES `session` (`animal_id`, `psy_id`) ON UPDATE CASCADE,
   CONSTRAINT `trial_ibfk_2` FOREIGN KEY (`animal_id`, `psy_id`, `cond_idx`) 
       REFERENCES `condition` (`animal_id`, `psy_id`, `cond_idx`) ON UPDATE CASCADE
-) ENGINE=InnoDB DEFAULT CHARSET=latin1 COMMENT='my newest table$' 
+) ENGINE=InnoDB DEFAULT CHARSET=latin1 COMMENT='visual stimulus trial' 
 ```
 
 
