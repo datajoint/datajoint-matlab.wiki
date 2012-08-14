@@ -48,7 +48,7 @@ Simply typing each expression at the MATLAB command prompt will display the firs
 ```
 
 ### Algebraic closure
-Algebraic closure means that the results of one expression can be used in another. This was illustrated in the simple example above. Well simply put, DataJoint has it and SQL does not.
+Algebraic closure means that the results of one expression can be used in another. This was illustrated in the simple example above. DataJoint has it and SQL does not.
 
 ### Simple table creation with well-designed referential constraints
 DataJoint provides its own syntax for creating tables directly from MATLAB code. The table definition is included as the first brace-percent comment of the table's `.m` file. Tables are created automatically upon the first invocation of the table in application code.
