@@ -108,7 +108,7 @@ DataJoint limits some operators to enforce clarity. For example, its projection 
 
 In DataJoint, all [[foreign keys]] between tables are formed between identically named fields. This convention allows easy specification of functional dependencies and easy relational [[join]] operators. It also allows to replace the many forms of the join operator in other language with a single natural [[join]] operator. In a large schema, this convention may lead to long composite [[primary keys]] in tables that are low in the dependency hierarchy, but MySQL handles these with ease.  This convention is particularly important in DataJoint because it allows tables across the database or multiple databases to be logically linked without having to follow the path of intermediate dependencies. 
 
-Still, for advanced users can issue SQL query directly from the MATLAB command line, e.g:
+Advanced users can circumvent DataJoint altogether issue SQL queries directly from the MATLAB command prompt, e.g:
 ```matlab
 >> query(dj.conn, 'CREATE DATABASE electrophys')
 ```
