@@ -44,7 +44,7 @@ Furthermore, this query can be incrementally built from its subexpressions, each
 ```
 Simply typing each expression at the MATLAB command prompt will display the first few rows from the query and their total count. Then the [fetch](fetching-data-into-the-MATLAB-workspace) command brings the data into the MATLAB workspace:
 ```
->> s = rel.fetch(*)
+>> s = rel.fetch('*')
 ```
 
 ### Algebraic closure
