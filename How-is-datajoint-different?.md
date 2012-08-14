@@ -25,7 +25,7 @@ For example, referring to the examples [[schema "common"]] and [[schema "two_pho
 ```
 rel = common.TpSession & 'lens="25x"' & (common.TpScan - tp.Sync)
 ```
-creates the relational variables `rel` which stand for "all the two-photon sessions using the 25&times; lens that have scans that have not been synchronized with the visual stimulus."  
+creates the relational variable `rel` which stand for "all the two-photon sessions using the 25&times; lens that have scans that have not been synchronized with the visual stimulus."  
 
 The equivalent SQL code would read something like
 ```sql
