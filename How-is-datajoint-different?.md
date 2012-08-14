@@ -94,8 +94,8 @@ DataJoint provides a job reservations process to enable [[distributed processing
 
 ## Cons
 
-### DataJoint is not SQL
-To achieve its strict adherence to the relational data model, its expressive power and simplicity, DataJoint imposes some limitations and conventions. This is done intentionally to avoid dangerous usage of SQL and to make the data model logically sound.
+### DataJoint is not a general-purpose interface
+DataJoint is designed for the sole purpose of providing a robust and intuitive data model for scientific data processing chains. As such it does not reproduce all the features and capability of SQL. To achieve its strict adherence to the relational data model, its expressive power and simplicity, DataJoint imposes some limitations and conventions. This is done intentionally to avoid dangerous usage of SQL and to make the data model logically sound.
 
 Here are some examples of such conventions and limitations:
 
