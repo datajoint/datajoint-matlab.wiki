@@ -25,7 +25,7 @@ For example, referring to the examples [[schema "common"]] and [[schema "two_pho
 ```
 rel = common.TpSession & 'lens="25x"' & (common.TpScan - tp.Sync)
 ```
-means "all two-photon sessions using the 25&times; lens that have scans that have not been synchronized with the visual stimulus."  
+creates the relational variables `rel` which stand for "all the two-photon sessions using the 25&times; lens that have scans that have not been synchronized with the visual stimulus."  
 
 The equivalent SQL code would read something like
 ```sql
@@ -48,7 +48,7 @@ Simply typing each expression at the MATLAB command prompt will display the firs
 ```
 
 ### Algebraic closure
-Algebraic closure means that the results of one expression can be used in another. This was illustrated in the simple example above. DataJoint has it and SQL does not.
+Algebraic closure means that the results of one expression can be used in another. This was illustrated in the simple example above. DataJoint has it whereas SQL does not.
 
 ### Simple table creation with well-designed referential constraints
 DataJoint provides its own syntax for creating tables directly from MATLAB code. The table definition is included as the first brace-percent comment of the table's `.m` file. Tables are created automatically upon the first invocation of the table in application code.
