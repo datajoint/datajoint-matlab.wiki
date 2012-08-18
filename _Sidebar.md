@@ -3,14 +3,14 @@
 * [[how is datajoint different?]]
 
 ## Setting up
-* [[set up MySQL server]]
+* [[set up a MySQL server]]
 * [[download the DataJoint library]]
-* [[create DataJoint schemas]]
+* [[create a DataJoint schema]]
 
 ## Data definition
 * [[base relvars]]
-* [[table declaration]]
 * [[table tiers]]
+* [[table declaration]]
 * [[datatypes]]
 * [[primary keys]]
 * [[foreign keys]]
