@@ -13,7 +13,7 @@ Here `rel` contains all the tuples from `original` that do **not** match the con
 
 The condition `cond` can another relvar, a structure array, or string containing a condition.
 
-## Restriction by another relvar
+## Restriction by another relvar (aka 'semjoin' and 'antijoin')
 Recall that two tuples _match_ when their identically named attributes contain equal values.  When `cond` is another relvar, the result of `original & cond` will contain all tuples for which there exist a matching tuple in `cond`.
 
 For example, referring to [[schema common]] and [[schema psy]]
