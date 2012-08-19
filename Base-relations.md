@@ -41,4 +41,4 @@ self =
 45 tuples (0.0382 s)
 ```
 
-Note that relvar variables do not themselves contain any data. They only form the specific query that can be  used to [fetch data](fetching data) in the MATLAB workspace.
+Note that the relvar objects do not themselves contain any data. They only form the specific query that can be  used to [fetch data](fetching data) in the MATLAB workspace.
