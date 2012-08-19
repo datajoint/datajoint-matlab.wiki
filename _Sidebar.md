@@ -19,14 +19,6 @@
 * [[dropping tables]]
 * [[modifying tables]]
 
-## Database design
-* [[normalization]]
-* [[hierarchical dependencies]]
-* [[non-hierarchical dependencies]]
-* [[table parameterization]]
-* [[grouping]]
-* [[conditional dependencies]]
-
 ## Data entry
 * [[entering data from MATLAB]]
 * [[entering data from other software]]
@@ -41,6 +33,14 @@
 * [[fetching data into the MATLAB workspace]]
 * [[deleting data]]
 * [[query optimization]]
+
+## Database design
+* [[normalization]]
+* [[hierarchical dependencies]]
+* [[non-hierarchical dependencies]]
+* [[table parameterization]]
+* [[grouping]]
+* [[conditional dependencies]]
 
 ## Computing 
 * [[populating computed data]]
