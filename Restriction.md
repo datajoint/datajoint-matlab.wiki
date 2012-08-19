@@ -55,3 +55,20 @@ rel = common.TpSession & ...
 will contain all two-photon imaging sessions that were performed under fentanyl anesthesia using the 25&times; or the 16&times; objective lens in which the subject was born after June 1, 2012. 
 
 ## Restriction by a union of conditions
+In the expression `rel = `original` & (cond1 | cond2)` the result `rel` will contain tuples from `original` that match either `cond1` or `cond2`, where `cond1` must be relvar but `cond2` can be a struct or a string. Additional conditions can be thus united, `rel = original - (cond1 | cond2 | cond3 ...)`.
+
+Note that the expression `rel | cond` by itself does not produce a valid relation and can only be used to restrict another relation.
+
+For example
+```
+rel = common.Animal & (psy.Session | common.TpSession)
+```
+will describe all animals that have participated in a psychophysics session or a two-photon session or both.
+
+```
+rel = common.Animal - (psy.Session | common.TpSession)
+```
+is logically equivalent to 
+```
+rel = common.Animal - psy.Session - common.TpSession
+```
