@@ -18,10 +18,12 @@ Ask your database administrator to create schemas for your project and obtain th
 ### Specify the connection information
 Assign the connection information to the DataJoint environment variables `DJ_HOST`, `DJ_USER`, and `DJ_PASS`. Environment variables are specified differently on different operating systems. For example, on MacOS X, you can add the following lines to `~/.profile`:
 ```
-EXPORT DJ_HOST = "mysqlhost.university.edu:3306"    # server:port
+EXPORT DJ_HOST = "mysqlhost.university.edu:3306"    
 EXPORT DJ_USER = "myusername"
 EXPORT DJ_PASS = "mypassword"
 ```
+Note that the server port is appended to the host name, separated by a column.
+
 On Windows, the environment variables are set through the **Properties** dialog of the **My computer** icon. See http://support.microsoft.com/kb/310519 (Windows XP) or http://www.itechtalk.com/thread3595.html (Windows 7).
 
 Alternatively, you may set the environment variables directly from MATLAB. For example, you could include the following lines to your **startup.m**.
