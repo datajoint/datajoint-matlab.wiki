@@ -41,8 +41,8 @@ dj.conn
 ### Optional: initial command
 For special technical reasons, sometimes users may want to execute an SQL query at the start of each connection. Use the optional environment variable `DJ_INIT` to specify the initial command. 
 
-For example, setting the initial query to
+For example, setting the initial command to
 ```
 setenv DJ_INIT 'SET SESSION sql_mode="TRADITIONAL"'
 ```
-will set the subsequent connections to the [traditional SQL model](http://dev.mysql.com/doc/refman/5.6/en/server-sql-mode.html). The initial command is used to modify session settings when they cannot be modified globally for all users using the server configuration file.
+will set the subsequent connections to the [traditional SQL mode](http://dev.mysql.com/doc/refman/5.6/en/server-sql-mode.html). The initial command is used to modify session settings when they cannot be modified globally for all users using the server configuration file.
