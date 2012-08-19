@@ -18,7 +18,7 @@ Ask your database administrator to create schemas for your project and obtain th
 ### Specify the connection information
 Assign the connection information to the DataJoint environment variables `DJ_HOST`, `DJ_USER`, and `DJ_PASS`. Environment variables are specified differently on different operating systems. For example, on MacOS X, you can add the following lines to `~/.profile`:
 ```
-EXPORT DJ_HOST = "mysqlhost.university.edu:3306"    # this is your database server and port
+EXPORT DJ_HOST = "mysqlhost.university.edu:3306"    # server:port
 EXPORT DJ_USER = "myusername"
 EXPORT DJ_PASS = "mypassword"
 ```
