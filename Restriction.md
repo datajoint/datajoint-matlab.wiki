@@ -48,7 +48,9 @@ Finally, `cond` could be a string containing a condition. These conditions are s
 
 For example,
 ```
-rel = common.TpSession & 'anesthesia="fentanyl" and lens in ("25x","16x")' & (common.Animal & 'date_of_birth>"2012-06-01"')
+rel = common.TpSession & ...
+    'anesthesia="fentanyl" and lens in ("25x","16x")' & ...
+    (common.Animal & 'date_of_birth>"2012-06-01"')
 ```
 will contain all two-photon imaging sessions that were performed under fentanyl anesthesia using the 25&times; or the 16&times; objective lens in which the subject was born after June 1, 2012. 
 
