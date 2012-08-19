@@ -38,7 +38,7 @@ returns all two-photon sessions for animal 14526.
 Restriction by a structure plays an important role for addressing tuples or for iterating over tuples. For example, to review groups of tuples in `common.TpScan' for each `common.TpSession`, the following code could be used:
 ```
 % iterate through two-photon scans
-for key = fetch(common.TpSession)'
+for key = fetch(common.TpSession)'   % primary key values of two-photon sessions
     rel = common.TpScan & key;
     % rel now represents all scans for the session identified by key
     ... do something with it here
