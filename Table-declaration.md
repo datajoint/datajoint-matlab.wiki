@@ -6,7 +6,7 @@ First, all blank lines are ignored.
 The first non-blank line identifies the table as follows:
 ```
     <package>.<TableName>(tier)   # comment about the table
-``` 
+```
 
 The table name must match the class name. 
 
