@@ -38,8 +38,13 @@ From MATLAB, check that your environment variables are set, e.g.
 ```
 To test your connection, type
 ```
-dj.conn
+>> dj.conn
 ```
+If you are familiar with SQL, you can execute SQL commands using the connection object returned by **dj.conn**:
+```
+>> query(dj.conn, 'SHOW SCHEMAS')
+```
+
 ### Optional: initial command
 For special technical reasons, sometimes users may want to execute an SQL query at the start of each connection. Use the optional environment variable `DJ_INIT` to specify the initial command. 
 
