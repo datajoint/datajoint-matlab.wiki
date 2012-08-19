@@ -1,6 +1,6 @@
 ## Overview
-* [[the relational data model]]
 * [[how is datajoint different?]]
+* [[the relational data model]]
 
 ## Setting up
 * [[set up a MySQL server]]
