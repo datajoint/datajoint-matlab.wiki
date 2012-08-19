@@ -39,7 +39,7 @@ attribute_name = default : datatype # comment
 ```
 the attribute name must start with a lowercase letter and contain only lowercase letters, digits, and underscores.
 
-`datatype` is a MySQL datatype. See the supported [datatypes].
+`datatype` is a MySQL datatype. See the supported [[datatypes]].
 
 When the default value is provided, then tuples may be inserted without specifying that attribute and the default value will be inserted.  String values and enum values must be enclosed in double quotes `""`.   
 
