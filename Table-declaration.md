@@ -25,6 +25,7 @@ Foreign keys are declared by including the line
 where `package.AnotherBaseRelvar` is the base relvar class name of the referenced table.
 
 The effect of adding a foreign key to a Relvar is:
+
 1. The primary key fields of the referenced table are added to the current table (except those that are already included.  Just as with other fields, they new fields are added as primary key fields if the reference is made above the separator and as subordinate fields if below the separator.
 1. A [foreign key constraint](foreign keys) is set to the referenced table.
 
