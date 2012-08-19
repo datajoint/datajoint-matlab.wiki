@@ -8,7 +8,7 @@ To create a new base relvar interactively, use the **dj.new** command:
 ```
 >> dj.new
 ```
-You will be prompted to enter the class name, its [table-tiers](tier), and its [[foreign keys]]. The class name must be in format `package.ClassName`. The `ClassName` must start with a capital letter and only include alphanumerical characters.
+You will be prompted to enter the class name, its [tier](table tiers), and its [[foreign keys]]. The class name must be in format `package.ClassName`. The `ClassName` must start with a capital letter and only include alphanumerical characters.
 
 Then **dj.new** will automatically create new .m file with the complete definition of the class. For example, if we specified the class name `tp.Test` with tier `manual`, the class definition file will be
 ```
