@@ -1,5 +1,5 @@
 ### What's a base relvar?
-As [already discussed](Create a DataJoint Schema), a DataJoint schema is a the pairing of MySQL database with a MATLAB package.  
+As [already discussed](Create a DataJoint Schema), a DataJoint schema is the pairing of a MySQL database with a MATLAB package.  
 
 A _base relvar_ is a MATLAB class in a DataJoint schema associated with a table in the database. Users first create base relvars, which in turn automatically create their tables. Thus a base relvar provides a full interface to its table.
 
@@ -29,3 +29,5 @@ end
 ```
 
 The first percent-brace comment block that starts with `%{` and ends with `%}` has special meaning in DataJoint. It contains the [[table declaration]].  Upon the first invocation of an object of this class, if the table is not yet created in the database, DataJoint will automatically create the table based on this declaration. 
+
+The name of the created table will be similar to the name of the class with prefixes indicating the [[table tiers]]. For example, the computed base relvar `tp.OrientationTuning` will create the database table `__orientation_tuning`. However, DataJoint users never need to address tables by their internal names.
