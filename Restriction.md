@@ -24,7 +24,7 @@ the resulting relation `rel` will contain all animals that have participated in 
 
 If `cond` does not have any attributes with the same names as in `original`, then `rel` will be equal to `original`. 
 
-In [relational algebra](http://en.wikipedia.org/wiki/Relational_algebra) restrictions by another relation are known as [semijoin](http://en.wikipedia.org/wiki/Relational_algebra#Semijoin_.28.E2.8B.89.29.28.E2.8B.8A.29) and [antijoin](http://en.wikipedia.org/wiki/Relational_algebra#Antijoin_.28.E2.96.B7.29).
+In [relational algebra](http://en.wikipedia.org/wiki/Relational_algebra) restrictions by another relation are known as [semijoin](http://en.wikipedia.org/wiki/Relational_algebra#Semijoin_.28.E2.8B.89.29.28.E2.8B.8A.29) (`&`) and [antijoin](http://en.wikipedia.org/wiki/Relational_algebra#Antijoin_.28.E2.96.B7.29) (`-`).
 
 ## Restriction by a structure array
 Relations can be represented in MATLAB by structure arrays.  Restriction by a structure array has the same meaning as restriction by another relvar.  
