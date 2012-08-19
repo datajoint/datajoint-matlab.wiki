@@ -1,4 +1,4 @@
-DataJoint for MATLAB is a high-level programming interface to relational databases. It was designed by Dimitri Yatsenko in [Andreas Tolias' Lab](http://toliaslab.org) for the distributed processing and management of large volumes of data in a science lab. DataJoint is built on the foundation of the relational data model and prescribes a consistent method for organizing, populating, and querying data.
+DataJoint for MATLAB is a high-level programming interface for relational databases designed to support data processing chains in science labs. It was developed by Dimitri Yatsenko in [Andreas Tolias' Lab](http://toliaslab.org) for the distributed processing and management of large volumes of data in a science lab. DataJoint is built on the foundation of the relational data model and prescribes a consistent method for organizing, populating, and querying data.
 
 The primary repository is currently hosted on [google code](http://code.google.com/p/datajoint/). Future versions will be posted here.
 
