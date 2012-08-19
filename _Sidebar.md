@@ -1,5 +1,5 @@
 ## Overview
-* [[how is datajoint different?]]
+* [[how is DataJoint different?]]
 * [[the relational data model]]
 
 ## Setting up
