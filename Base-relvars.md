@@ -30,4 +30,4 @@ end
 
 The first percent-brace comment block that starts with `%{` and ends with `%}` has special meaning in DataJoint. It contains the [[table declaration]].  Upon the first invocation of an object of this class, if the table is not yet created in the database, DataJoint will automatically create the table based on this declaration. 
 
-The name of the created table will be similar to the name of the class with prefixes indicating the [[table tiers]]. For example, the computed base relvar `tp.OrientationTuning` will create the database table `__orientation_tuning`. However, DataJoint users never need to address tables by their internal names.
+The name of the created table will be similar to the name of the class with prefixes indicating the [[table tiers]]. For example, the computed base relvar `tp.OrientationTuning` will create the database table `__orientation_tuning`, where the double-underscore prefix indicates that this is a computed table.  However, DataJoint users never need to address tables by their internal names.
