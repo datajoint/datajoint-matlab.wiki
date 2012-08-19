@@ -30,7 +30,7 @@
 * [[project, rename, extend, and aggregate]]
 
 ## Retrieving and deleting data
-* [[fetching data into the MATLAB workspace]]
+* [[fetching data]]
 * [[deleting data]]
 * [[query optimization]]
 
