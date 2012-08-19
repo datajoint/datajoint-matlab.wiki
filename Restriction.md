@@ -4,14 +4,14 @@ In DataJoint, relational restriction is implemented using MATLAB operators `&` a
 ```
 rel = original & cond
 ```
-Here `rel` contains all the tuples from `original` that match the condition `cond`.
+Here `rel` contains all the tuples from `original` that match condition `cond`.
 
 ```
 rel = original - cond
 ```
-Here `rel` contains all the tuples from `original` that do **not** match the condition `cond`.
+Here `rel` contains all the tuples from `original` that do **not** match condition `cond`.
 
-The condition `cond` can another relvar, a structure array, or string containing a condition.
+The condition `cond` can be another relvar, a structure array, or string containing a condition.
 
 ## Restriction by another relvar: _semjoin_ and _antijoin_
 Recall that two tuples _match_ when their identically named attributes contain equal values.  When `cond` is another relvar, the result of `original & cond` will contain all tuples for which there exist a matching tuple in `cond`.
