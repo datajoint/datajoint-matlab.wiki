@@ -76,7 +76,7 @@ Another example:
 ```
 rel = common.Animal - (psy.Session | common.TpSession)
 ```
-will describe all animals that participated neither in psychophysics sessions nor two-photon sessions, which is logically equivalent to 
+will describe all animals that did not participate in either kind of session, which is logically equivalent to 
 ```
 rel = common.Animal - psy.Session - common.TpSession
 ```
