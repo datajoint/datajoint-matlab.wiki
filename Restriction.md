@@ -1,4 +1,4 @@
-[Relational restriction](http://en.wikipedia.org/wiki/Selection_(relational_algebra%29 ) selects tuples from the original relation that meet a given condition.
+[Relational restriction](http://en.wikipedia.org/wiki/Selection_(relational_algebra%29 ) selects the subset of tuples that meet a given condition.
 
 In DataJoint, relational restriction is implemented using MATLAB operators `&` and `-`. 
 ```
