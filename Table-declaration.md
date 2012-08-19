@@ -49,4 +49,4 @@ When the special value of `null` is specified as the default, the the attribute 
 The special value `CURRENT_TIMESTAMP` can be used as the default of `timestamp` fields, which is commonly used to timestamp the data.
 
 ## examples
-Review examples in the base relvars in the [schemas of the commons repository](https://github.com/dimitri-yatsenko/commons/tree/master/schemas).
+Review examples of table declarations in the base relvars in the [commons repository](https://github.com/dimitri-yatsenko/commons/tree/master/schemas).
