@@ -6,8 +6,7 @@ You can also set up a server on your own.  There are multiple resources on line 
 
 Upon installation, you will need to update the server configuration file (usually `my.cnf` or `my.ini`)  to accommodate large data packages that you will be sending and receiving from the server.
 
-Here is the configuration file from my current server on MacOS X, which was installed using MAMP.
-
+Here is the configuration file `/Applications/MAMP/conf/my.cnf` from my current server on MacOS X, which was installed using MAMP.
 ```
 # Example MySQL config file for very large systems.
 #
