@@ -25,9 +25,9 @@
 
 ## Relational operators
 * [[base relations]]
-* [[restrict, semijoin, antijoin, and union]] 
+* [[restriction]] 
 * [[join]]
-* [[project, rename, extend, and aggregate]]
+* [[projection]]
 
 ## Retrieving and deleting data
 * [[fetching data]]
