@@ -1,4 +1,4 @@
-The entity relation ship diagram displays the tables in the schema and the foreign key dependencies between them. To view the entity relationship diagram of the entire schema, type
+The entity relation ship diagram displays the tables in the schema and the foreign key dependencies between them. To view the entity relationship diagram of the entire DataJoint schema called `<package>`, type
 ```
 >> erd <package>
 ```
