@@ -4,21 +4,52 @@ In DataJoint, relational restriction is implemented using MATLAB operators `&` a
 ```
 rel = original & cond
 ```
-Here `rel` contains all the tuples from `original` matching the condition `cond`.
+Here `rel` contains all the tuples from `original` that match the condition `cond`.
 
 ```
 rel = original - cond
 ```
-Here `rel` contains all the tuples from `original` **not** matching the condition `cond`.
+Here `rel` contains all the tuples from `original` that do **not** match the condition `cond`.
 
 The condition `cond` can another relvar, a structure array, or string containing a condition.
 
 ## Restriction by another relvar
-TODO
+Recall that two tuples _match_ when their identically named attributes contain equal values.  When `cond` is another relvar, the result of `original & cond` will contain all tuples for which there exist a matching tuple in `cond`.
+
+For example, referring to [[schema common]] and [[schema psy]]
+```
+rel = (common.Animal & psy.Session) - common.TpSession
+```
+the resulting relation `rel` will contain all animals that have participated in at least one psychophysics session but have not had any two-photon imaging performed on them.
+
+If `cond` does not have any attributes with the same names as in `original`, then `rel` will be equal to `original`. 
 
 ## Restriction by a structure array
-TODO
+Relations can be represented in MATLAB by structure arrays.  Restriction by a structure array has the same meaning as restriction by another relvar.  
+
+For example,
+```
+rel = common.TpSession & struct('animal_id', 14526)
+```
+returns all two-photon sessions for animal 14526.
+
+Restriction by a structure plays an important role for addressing tuples or for iterating over tuples. For example, to review groups of tuples in `common.TpScan' for each `common.TpSession`, the following code could be used:
+```
+% iterate through two-photon scans
+for key = fetch(common.TpSession)'
+    rel = common.TpScan & key;
+    % rel now represents all scans for the session identified by key
+    ... do something with it here
+end
+```
 
 ## Restriction by a string condition
-TODO
+Finally, `cond` could be a string containing a condition. These conditions are simply plugged into the SQL query and must be specified in SQL boolean expression syntax.
+
+For example,
+```
+rel = common.TpSession & 'anesthesia="fentanyl" and lens in ("25x","16x")' & (common.Animal & 'date_of_birth>"2012-06-01"')
+```
+will contain all two-photon imaging sessions that were performed under fentanyl anesthesia using the 25&times; or the 16&times; objective lens in which the subject was born after June 1, 2012. 
+
 ## Restriction by a union of conditions
