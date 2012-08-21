@@ -9,5 +9,5 @@ For example, to drop the table of the class `tp.Segmentation`
 
 ## See also
 ```
-help dj.Table/drop
+>> help dj.Table/drop
 ```
