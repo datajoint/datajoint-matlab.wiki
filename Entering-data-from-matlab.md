@@ -3,9 +3,17 @@ One can insert tuples into tables from MATLAB scripts using the `insert` command
 For example, insert information about an animal from the MATLAB command line.
 ```
 >> insert(common.Animal, struct(...
-    'animal_id', 4, ...
+    'animal_id', 13, ...
     'date_of_birth', '2012-07-01', ...
     'animal_notes', 'test dummy'))
+```
+or insert multiple tuples 
+```
+>> insert(common.Animal, cell2struct({
+         13        '2012-07-01'      'M'   'test dummy'
+         14        '2012-07-02'      'F'   'another test'
+         15        '2012-08-01       'M'   ''
+}',  {'animal_id'  'date_of_birth'  'sex'  'animal_notes'})
 ```
 
 Another example is the [`Logger` class](https://github.com/dimitri-yatsenko/commons/blob/master/visual-stimuli/%2Bstims/%2Bcore/Logger.m) in the visual stimulus program from in the [commons repository](https://github.com/dimitri-yatsenko/commons/), which inserts visual stimulus data in the course of a visual stimulus session. 
