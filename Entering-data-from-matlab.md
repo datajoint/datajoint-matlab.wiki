@@ -12,7 +12,7 @@ or insert multiple tuples
 >> insert(common.Animal, cell2struct({
          13        '2012-07-01'      'M'   'test dummy'
          14        '2012-07-02'      'F'   'another test'
-         15        '2012-08-01       'M'   ''
+         15        '2012-08-01'      'M'   ''
 }',  {'animal_id'  'date_of_birth'  'sex'  'animal_notes'})
 ```
 
