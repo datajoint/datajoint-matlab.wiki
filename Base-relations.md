@@ -2,7 +2,7 @@ A [Base relvar object](base relvars) represents the relation containing the enti
 
 Other relations can now be derived from base relvars using relational operators. 
 
-The display `display` method shows few tuples from the table and the total count of tuples.  For example, simply typing the class name of `common.Animal` from [[schema "common"]](example schemas) will display
+The display `display` method shows few tuples from the table and the total count of tuples.  For example, simply typing the class name of `common.Animal` from [schema "common"](example schemas) will display
 
 ```
 >> common.Animal
