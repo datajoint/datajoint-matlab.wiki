@@ -50,7 +50,4 @@
 * [[distributed processing]]
 
 ## Examples
-* [[schema "common"]]
-* [[schema "two-photon"]]
-* [[schema "psy"]]
-* [[schema "optical"]]
+* [[example schemas]]
