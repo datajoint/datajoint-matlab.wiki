@@ -7,4 +7,4 @@ DataJoint is free software distributed under the [MIT License](http://opensource
 
 # Dependencies
 * MATLAB R2009a or higher, R2011a or later is recommended.
-* [mYm library](https://github.com/dimitri-yatsenko/mym) used as the low-level MySQL API.  The original project is at [sourceforge](http://sourceforge.net/projects/mym/) and at [Matlab Central](http://www.mathworks.com/matlabcentral/linkexchange/links/1313-mysql-connector-mym).
+* [mYm library](https://github.com/datajoint/mym) used as the low-level MySQL API.  The original project is at [sourceforge](http://sourceforge.net/projects/mym/) and at [Matlab Central](http://www.mathworks.com/matlabcentral/linkexchange/links/1313-mysql-connector-mym).
