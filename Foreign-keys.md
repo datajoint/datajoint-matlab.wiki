@@ -12,7 +12,7 @@ For example, table [`common.TpScan`](http://github.com/atlab/commons/blob/master
 The line `-> common.TpSession` in the declaration of `common.TpSession` creates the foreign key constraint. 
 
 Effects
-_______
+------
 Adding a foreign key has the following effects:
 * The primary key attributes of the referenced table are added to the declaration of the dependent table. 
 For example, the primary key of `common.TpScan` in our example will become `(animal_id,tp_session,scan_idx)`.
