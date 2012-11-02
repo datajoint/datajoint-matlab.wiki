@@ -28,7 +28,7 @@ Starting with a _base relvar_ expressing the complete contents of a given  _tabl
 ### matching tuples
 The key concept at the foundation of data manipulations in the relational model is _tuple matching_.  Two tuples match if their identically named attributes contain equal values.  
 
-Thus one tuple may be used to address a group of  other matching tuples in a relation (e.g. see [[restrict, semijoin, antijoin, and union]]). Two tuples may be merged into one if they match, but not otherwise. The _join_ of two relations is the set of all possible merged pairs from the two original relations.
+Thus one tuple may be used to address a group of  other matching tuples in a relation (e.g. see the restrict, semijoin, antijoin, and union operators in [[restriction]]). Two tuples may be merged into one if they match, but not otherwise. The _join_ of two relations is the set of all possible merged pairs from the two original relations.
 
 ### primary keys
 In DataJoint, each relation has one _primary key_ comprising a subset of its attributes that are designated to uniquely identify any tuple in the relation. No two tuples in the same relation can have the same combination of values in their primary key fields.  To uniquely identify a tuple in the relation, one must provide the values of the primary key fields as a matching tuple.
