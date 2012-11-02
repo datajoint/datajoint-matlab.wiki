@@ -8,7 +8,7 @@ Normalize tables
 ------------
 Before learning the relational model, most programmers tend to lump too many things in one table similar to working with spreadsheets.  Relations are not spreadsheets.  [ Database normalization](http://en.wikipedia.org/wiki/Database_normalization) is the systematic process of dividing tables into separate simpler tables until they meet formal sets of criteria known as [Normal Forms](http://en.wikipedia.org/wiki/Database_normalization). Properly normalized tables store all information exactly once and relate it precisely to other information, precluding many anomalies arising in data manipulations.
 
-The normal forms have been humorously summed up by this solemn oath: ``Every attribute in a table must relate a fact about the primary key, the whole key, and nothing but the key --- so help me [Codd](http://en.wikipedia.org/wiki/Edgar_F._Codd)."  If some attributes are not directly associated with the entire [PrimaryKey primary key], they must reside in a different table with a different primary key.  
+The normal forms have been humorously summed up by this solemn oath: ``Every attribute in a table must relate a fact about the primary key, the whole key, and nothing but the key --- so help me [Codd](http://en.wikipedia.org/wiki/Edgar_F._Codd)."  If some attributes are not directly associated with the entire [primary key](primary keys), they must reside in a different table with a different primary key.  
 
 Here are a few common signs indicating that a table may need to be split:
 * The same data needs to be entered or updated in more than one place, possibly in different forms.  This indicates that the duplicated data must be moved to their separate table and referred to by other tables. 
