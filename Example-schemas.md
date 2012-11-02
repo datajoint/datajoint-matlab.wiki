@@ -1,3 +1,3 @@
-These wiki pages make use of examples from working DataJoint schemas `common` (manually entered information about subjects and experiments), `tp` (processing of two-photon fluorescence signals of calcium signals), `opt` (optical imaging of intrinsic signals), and possibly others.
+These wiki pages make use of examples from working DataJoint schemas `common` (manually entered information about subjects and experiments), `psy` (visual stimulus information), `tp` (processing of two-photon fluorescence signals of calcium signals), `opt` (optical imaging of intrinsic signals), and possibly others.
 
 These schemas are currently in use in [Andreas Tolias' lab](http://toliaslab.org). Their source code is made public in the `commons` repository at http://github.com/atlab/commons to be used as examples for DataJoint.  These schemas are under development and may change over time.
