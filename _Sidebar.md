@@ -39,8 +39,7 @@
 * [[hierarchical dependencies]]
 * [[non-hierarchical dependencies]]
 * [[table parameterization]]
-* [[grouping]]
-* [[conditional dependencies]]
+* [[group dependencies]]
 
 ## Computing 
 * [[populating computed data]]
