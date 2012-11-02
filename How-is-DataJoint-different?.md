@@ -14,7 +14,7 @@ That said, even experienced database programmers may accelerate their developmen
 DataJoint associates each table in the database with a MATLAB class. Users manipulate data by invoking the MATLAB classes that encapsulate the corresponding tables. 
 
 ### Data compatibility 
-DataJoint stores data in regular MySQL tables which can be accessed from many other software and programming environments. Any other language that has a MySQL API can be adapted to exchange data with DataJoint applications.  For example, the project [DataJoint-python](https://github.com/dimitri-yatsenko/datajoint-python) replicates DataJoint functionality for the Python programming language. 
+DataJoint stores data in regular MySQL tables which can be accessed from many other software and programming environments. Any other language that has a MySQL API can be adapted to exchange data with DataJoint applications.  For example, the project [DataJoint-python](https://github.com/datajoint/datajoint-python) replicates DataJoint functionality for the Python programming language. 
 
 ### Simplified relational algebra
 Many database languages that were originally intended to implement [[the relational data model]] have veered off course. A language like SQL enables relational concepts but hardly encourages them.  For example, the result of an SQL query can have unnamed fields or can have duplicate rows &mdash; which are both violations of relational concepts. SQL does not implement a useful relational algebra: a simple way to construct more complex expressions from simpler ones. As the result, SQL queries of any complexity quickly become cumbersome. 
