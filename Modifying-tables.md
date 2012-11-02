@@ -1,10 +1,12 @@
 Once a table has been declared and populated, it is still possible to change the structure of the table and its foreign keys. These changes are accomplished by the following methods:
 ```
   dj.Table/addAttribute
-  dj.Table/addForeignKey
   dj.Table/alterAttribute
   dj.Table/dropAttribute
+
+  dj.Table/addForeignKey
   dj.Table/dropForeignKey
+
   dj.Table/setTableComment
 ```
 
