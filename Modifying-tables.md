@@ -14,3 +14,4 @@ For example, change the definition of the existing field `nframes` in table `tp.
 ```
 tp.Align.table.alterAttribute('nframes', 'nframes: smallint  # total number of frames')
 ```
+Each of these functions will request user confirmation before automatically updating the table declaration in the class file.
