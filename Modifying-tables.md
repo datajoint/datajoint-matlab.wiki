@@ -1,0 +1,14 @@
+Once a table has been declared and populated, it is still possible to change the structure of the table and its foreign keys. These changes are accomplished by the following methods:
+```
+  dj.Table/addAttribute
+  dj.Table/addForeignKey
+  dj.Table/alterAttribute
+  dj.Table/dropAttribute
+  dj.Table/dropForeignKey
+  dj.Table/setTableComment
+```
+
+For example, change the definition of the existing field `nframes` in table `tp.Align`
+```
+tp.Align.table.alterAttribute('nframes', 'nframes: smallint  # total number of frames')
+```
