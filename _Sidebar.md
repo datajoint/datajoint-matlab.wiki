@@ -51,6 +51,6 @@
 
 ## Examples
 * [[schema "common"]]
-* [[schema "two_photon"]]
+* [[schema "two-photon"]]
 * [[schema "psy"]]
 * [[schema "optical"]]
