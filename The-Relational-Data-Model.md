@@ -13,7 +13,9 @@ A _tuple_ is a set of attribute name/value pairs. For example, the tuple
 
 in a given relation may represent a real-world fact such as "On Oct. 10, 2010, mouse #1001 weighed 21.5 grams.''  An attribute name is more than just a name: it implies a particular _datatype_ (domain) and a unique _role_ in the tuple and in the external world.  Thus attribute names must be unique in a tuple and their order in the tuple is not significant.  
 
-The closest equivalent of a tuple in Matlab is a structure. We will use the terms _attribute_ and _field_ interchangeably.
+The closest equivalent of a tuple in Matlab is a structure. 
+
+We will use the terms _attribute_ and _field_ interchangeably.
 
 ### relations
 A relation is a set of tuples that share the same set of attribute names. No duplicate tuples can exist in a relation.  The ordering of tuples in a relation is not significant.  
