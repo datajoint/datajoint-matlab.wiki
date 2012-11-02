@@ -1,3 +1,0 @@
-Several working DataJoint schemas from [Andreas Tolias' lab](http://toliaslab.org) are made public in the [commons repository](http://github.com/atlab/commons) to be used as examples in documentation. These schemas are used for the recording and processing of neural signals using two-photon calcium imaging, _in vitro_ and _in vivo_ whole-cell patch recordings, and optical imaging of intrinsic signals.  These schemas are under development and may change over time. 
-
-The schema "commons" contains the information that is entered manually during experiments. Additional information can found at http://github.com/atlab/commons. The source code is under schemas/+common. 
