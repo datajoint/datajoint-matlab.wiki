@@ -5,7 +5,9 @@ Invented by IBM researcher [Edgar F. Codd](http://en.wikipedia.org/wiki/Edgar_F.
 ## Basic concepts
 The following is a very brief informal introduction to  the relational data model as implemented by DataJoint.
 
-### attributes and tuples
+## headings 
+
+### tuples
 A _tuple_ is a set of attribute name/value pairs. For example, the tuple
 
      mouse_id   measure_date   weight 
@@ -18,12 +20,14 @@ The closest equivalent of a tuple in Matlab is a structure.
 We will use the terms _attribute_ and _field_ interchangeably.
 
 ### relations
-A relation is a set of tuples that share the same set of attribute names. No duplicate tuples can exist in a relation.  The ordering of tuples in a relation is not significant.  
+A relation is a set of tuples that share the same set of attribute names. No duplicate tuples can exist in a relation.  The ordering of tuples in a relation is not significant.
+
+A _base relation_ is the contents of a _table_ in the database. Operators of relational algebra produce new _derived relations_ from other relations.
 
 ### relvars
-A relvar (relation variable) is a variable specifying a relation. It is distinguished from the relation itself due to the fact that, even if a relvar remains unchanged, its corresponding  relation may be changed by other transactions elsewhere.
- 
-Starting with a _base relvar_ expressing the complete contents of a given  _table_ in the database, we can transform them into _derived relations_ by applying _relational operators_ until they contain only all the necessary information, and then retrieve their values into the MATLAB workspace.  We will use the term _table_ and _base relvar_ interchangeably. 
+A relation is a constant object. In contrast, a relvar (relation variable) is a variable that holds a relation. 
+
+Starting with a _base relvar_ expressing the complete contents of a given _table_ in the database, we can transform them into _derived relations_ by applying _relational operators_ until they contain only all the necessary information, and then retrieve their values into the MATLAB workspace.  We will use the term _table_ and _base relvar_ interchangeably. 
 
 ### matching tuples
 The key concept at the foundation of data manipulations in the relational model is _tuple matching_.  Two tuples match if their identically named attributes contain equal values.  
