@@ -5,8 +5,6 @@ Invented by IBM researcher [Edgar F. Codd](http://en.wikipedia.org/wiki/Edgar_F.
 ## Basic concepts
 The following is a very brief informal introduction to  the relational data model as implemented by DataJoint.
 
-## headings 
-
 ### tuples
 A _tuple_ is a set of attribute name/value pairs. For example, the tuple
 
