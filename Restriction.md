@@ -1,15 +1,16 @@
 [Relational restriction](http://en.wikipedia.org/wiki/Selection_(relational_algebra%29 ) selects the subset of tuples that meet a given condition.
 
 In DataJoint, relational restriction is implemented using MATLAB operators `&` and `-`. 
+
+The following expression assigns to `rel` all the tuples from `original` that match condition `cond`.
 ```
 rel = original & cond
 ```
-Here `rel` contains all the tuples from `original` that match condition `cond`.
 
+The following expression assigns to `rel` all the tuples from `original` that do not match condition `cond`.
 ```
 rel = original - cond
 ```
-Here `rel` contains all the tuples from `original` that do **not** match condition `cond`.
 
 The condition `cond` can be another relvar, a structure array, or string containing a condition.
 
