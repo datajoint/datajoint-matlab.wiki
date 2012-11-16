@@ -4,7 +4,7 @@ The fetch operators always perform a relational [[projection]] and accept the sa
 
 For more details, see 
 ```
->> doc dj.GeneralRelvar/fetch
->> doc dj.GeneralRelvar/fetch1
->> doc dj.GeneralRelvar/fetchn
+>> doc dj.Relvar/fetch
+>> doc dj.Relvar/fetch1
+>> doc dj.Relvar/fetchn
 ```
