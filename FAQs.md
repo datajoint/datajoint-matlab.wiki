@@ -6,20 +6,24 @@ DataJoint is currently used to organize the experiment data of at least three sy
 
 The [Python version](https://github.com/datajoint/datajoint-python) of DataJoint has only the basic functionality and needs additional work. 
 
-2. How can I learn DataJoint?
+2. How do I get started?
 ----
-DataJoint was initially developed for the internal use in our lab, so we didn't spend a lot of time writing manuals and tutorials. However, it gaining momentum and we are preparing a technical paper on its use. The documentation will continue to improve.
+DataJoint was initially developed for the internal use in our lab, so we didn't spend a lot of time writing manuals and tutorials. However, it is gaining momentum and we are preparing a technical paper on its use. The documentation will continue to improve.
 
-The documentation comprises (1) this wiki, (2) built-in help, and (3) included Matlab-style HTML documentation files. The documentation still needs improvement. In the meantime, please don't hesitate to [ask questions](mailto:yatsenko@cns.bcm.edu).
+The documentation comprises (1) this wiki, (2) built-in help, and (3) included Matlab-style HTML documentation files. The documentation still needs improvement. 
+
+To make learning easier, we are making some of our working DataJoint schemas publicly available at https://github.com/atlab/commons. Since these are working schemas, they may evolve overtime.
+
+While we have a relatively small user base and the documentation is rudimentary, e-mail your questions to [Dimitri Yatsenko](mailto:yatsenko@cns.bcm.edu).
 
 
-2. How big are the datasets that can be handled with DataJoint? 
+3. How big are the datasets that can be handled with DataJoint? 
 ------
 DataJoint uses MySQL's InnoDB engine as its back end. The data size limits can be found here  http://dev.mysql.com/doc/refman/5.6/en/limits.html. For example, the maximum table space managed by the InnoDB engine (DataJoint's default) is 64 TiB, but the data are typically distributed across multiple tables.
 
 The daily output of our lab may be on the order of hundreds of GB of raw data. The processing chain extracts only the essential data and imports it into the database. Still, even the essential data may exceed tens of  GB per day.
 
-3. Do you store raw data in the database?
+4. Do you store raw data in the database?
 -----
 Typically not. The acquisition software writes out the raw data into files. The DataJoint processing chain then imports the essential data from the raw files. For example, the class `tp.Align` performs motion correction of two-photon microscopy movies in external raw files but only stores the motion correction coefficients (See https://github.com/atlab/commons). 
 
@@ -27,7 +31,7 @@ However, it's up to the user to decide which data go into the database.
 
 Since DataJoint uses regular MySQL tables to store data, other software can be written to write data directly into the database bypassing DataJoint altogether.
 
-4. What alternative systems did you consider and why did you end up writing your own system?
+5. What alternative systems did you consider and why did you end up writing your own system?
 -----
 In many labs, the default data management scheme comprises the OS file system with clever naming conventions with additional meta data stored in CSV, XML, .MAT files, for example. This works fine for dead storage, but makes more interesting queries difficult.  Also, data dependencies are difficult to maintain. 
 
