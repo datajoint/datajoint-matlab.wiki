@@ -1,7 +1,7 @@
 ## Overview
 * [[how is DataJoint different?]]
 * [[the relational data model]]
-* [FAQs](Frequently asked questions)
+* [[FAQs]]
 
 ## Setting up
 * [[set up a MySQL server]]
