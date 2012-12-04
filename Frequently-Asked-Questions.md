@@ -1,6 +1,6 @@
 1. Is DataJoint ready?
 ----
-The MATLAB version of DataJoint is fairly mature. It has no outstanding issues. If any issues arise, you can view or submit them here https://github.com/datajoint/datajoint-matlab/issues.
+The MATLAB version of DataJoint is fairly mature. It has no outstanding issues. If any issues arise, you can view or submit them here https://github.com/datajoint/datajoint-matlab/issues. DataJoint is currently used to organize data of at least three systems neuroscience labs.
 
 The documentation comprises (1) this wiki, (2) built-in help, and (3) included Matlab-style HTML documentation files. The documentation still needs improvement. In the meantime, please don't hesitate to [ask questions](mailto:yatsenko@cns.bcm.edu).
 
