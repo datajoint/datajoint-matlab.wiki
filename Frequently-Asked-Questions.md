@@ -2,7 +2,7 @@
 ----
 The MATLAB version of DataJoint is fairly mature. It has no outstanding issues. If any issues arise, you can view or submit them here https://github.com/datajoint/datajoint-matlab/issues.
 
-The documentation comprises (1) this wiki, (2) built-in help, and (3) included Matlab-style HTML documentation files. The documentation still needs improvement. In the meantime, please don't hesitate to ask questions. 
+The documentation comprises (1) this wiki, (2) built-in help, and (3) included Matlab-style HTML documentation files. The documentation still needs improvement. In the meantime, please don't hesitate to [ask questions](mailto:yatsenko@cns.bcm.edu).
 
 The Python version of DataJoint has only the basic functionality and needs additional work. 
 
@@ -22,7 +22,7 @@ Since DataJoint uses regular MySQL tables to store data, other software can be w
 
 4. What alternative systems did you consider and why did you end up writing your own system?
 -----
-For most labs, the default data management scheme is to use use the OS file system with clever naming conventions with additional meta data and notes stored in CSV, XML, .MAT files, for example. This works fine for dead storage, but makes more interesting queries difficult.  Also, data dependencies are difficult to maintain. 
+In many labs, the default data management scheme comprises the OS file system with clever naming conventions with additional meta data stored in CSV, XML, .MAT files, for example. This works fine for dead storage, but makes more interesting queries difficult.  Also, data dependencies are difficult to maintain. 
 
 Another alternative is to use a relational database system (e.g. MySQL) using SQL. However, SQL queries are typically cumbersome. SQL requires significant training to be used effectively. DataJoint makes using the proper relational data model easier. More on this in [[how is DataJoint different?]]
 
