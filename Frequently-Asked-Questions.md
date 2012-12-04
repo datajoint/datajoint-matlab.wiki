@@ -2,9 +2,14 @@
 ----
 The MATLAB version of DataJoint is fairly mature. It has no outstanding issues. If any issues arise, you can view or submit them here https://github.com/datajoint/datajoint-matlab/issues. DataJoint is currently used to organize data of at least three systems neuroscience labs.
 
+The [Python version](https://github.com/datajoint/datajoint-python) of DataJoint has only the basic functionality and needs additional work. 
+
+2. How can I learn DataJoint?
+----
+DataJoint was initially developed for the internal use in our lab, so we didn't spend a lot of time writing manuals and tutorials. However, it gaining momentum and we are preparing a technical paper on its use. The documentation will continue to improve.
+
 The documentation comprises (1) this wiki, (2) built-in help, and (3) included Matlab-style HTML documentation files. The documentation still needs improvement. In the meantime, please don't hesitate to [ask questions](mailto:yatsenko@cns.bcm.edu).
 
-The Python version of DataJoint has only the basic functionality and needs additional work. 
 
 2. How big are the datasets that can be handled with DataJoint? 
 ------
@@ -26,4 +31,4 @@ In many labs, the default data management scheme comprises the OS file system wi
 
 Another alternative is to use a relational database system (e.g. MySQL) using SQL. However, SQL queries are typically cumbersome. SQL requires significant training to be used effectively. DataJoint makes using the proper relational data model easier. More on this in [[how is DataJoint different?]]
 
-DataJoint met our need for a flexible, light-weight, yet capable system that is easy to learn for newcomers.
+DataJoint met our need for a flexible, light-weight, yet capable system that is easy to learn and use.
