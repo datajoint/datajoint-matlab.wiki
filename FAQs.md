@@ -12,7 +12,7 @@ DataJoint was initially developed for the internal use in our lab, so we didn't 
 
 The documentation comprises (1) this wiki, (2) built-in help, and (3) included Matlab-style HTML documentation files. The documentation still needs improvement. 
 
-To make learning easier, we are making some of our working DataJoint schemas publicly available at https://github.com/atlab/commons. Since these are working schemas, they may evolve overtime.
+To make learning easier, we are making some of our working DataJoint schemas publicly available at https://github.com/atlab/commons. Since these are working schemas, they may evolve over time.
 
 While we have a relatively small user base and the documentation is rudimentary, e-mail your questions to [Dimitri Yatsenko](mailto:yatsenko@cns.bcm.edu).
 
