@@ -2,7 +2,7 @@
 ------
 DataJoint uses MySQL's InnoDB engine as its back end. The data size limits can be found here  http://dev.mysql.com/doc/refman/5.6/en/limits.html. For example, the maximum table space managed by the InnoDB engine (DataJoint's default) is 64 TiB, but the data are typically distributed across multiple tables.
 
-The daily output of our lab may be on the order of hundreds of GB of raw data. The processing chain extracts only the essential data and imports it into the database. Still, even the essential data may exceed tends of  GB per day.
+The daily output of our lab may be on the order of hundreds of GB of raw data. The processing chain extracts only the essential data and imports it into the database. Still, even the essential data may exceed tens of  GB per day.
 
 2. Do you store raw data in the database?
 -----
