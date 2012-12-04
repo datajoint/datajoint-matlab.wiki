@@ -12,18 +12,21 @@ DataJoint was initially developed for the internal use in our lab, so we didn't 
 
 The documentation comprises (1) this wiki, (2) built-in help, and (3) included Matlab-style HTML documentation files. The documentation still needs improvement. 
 
-To make learning easier, we are making some of our working DataJoint schemas publicly available at https://github.com/atlab/commons. Since these are working schemas, they may evolve over time.
+To make learning easier, we are making some of our working DataJoint schemas publicly available at https://github.com/atlab/commons. Since these are working schemas, they may evolve over time.  However, these schemas cannot be used as training examples because they require external data. The best way to learn is to use these example to create your own schemas.
 
 While we have a relatively small user base and the documentation is rudimentary, e-mail your questions to [Dimitri Yatsenko](mailto:yatsenko@cns.bcm.edu).
 
+3. What kind of data can DataJoint accommodate? 
+----
+DataJoint is a general framework that helps organize data using the relational data model. It can accommodate any data.  In its most common use, data are inserted from MATLAB, so if it can be stored in a MATLAB variable, it can be stored in DataJoint. 
 
-3. How big are the datasets that can be handled with DataJoint? 
+4. How big are the datasets that can be handled with DataJoint? 
 ------
 DataJoint uses MySQL's InnoDB engine as its back end. The data size limits can be found here  http://dev.mysql.com/doc/refman/5.6/en/limits.html. For example, the maximum table space managed by the InnoDB engine (DataJoint's default) is 64 TiB, but the data are typically distributed across multiple tables.
 
 The daily output of our lab may be on the order of hundreds of GB of raw data. The processing chain extracts only the essential data and imports it into the database. Still, even the essential data may exceed tens of  GB per day.
 
-4. Do you store raw data in the database?
+5. Do you store raw data in the database?
 -----
 Typically not. The acquisition software writes out the raw data into files. The DataJoint processing chain then imports the essential data from the raw files. For example, the class `tp.Align` performs motion correction of two-photon microscopy movies in external raw files but only stores the motion correction coefficients (See https://github.com/atlab/commons). 
 
@@ -31,7 +34,7 @@ However, it's up to the user to decide which data go into the database.
 
 Since DataJoint uses regular MySQL tables to store data, other software can be written to write data directly into the database bypassing DataJoint altogether.
 
-5. What alternative systems did you consider and why did you end up writing your own system?
+6. What alternative systems did you consider and why did you end up writing your own system?
 -----
 In many labs, the default data management scheme comprises the OS file system with clever naming conventions with additional meta data stored in CSV, XML, .MAT files, for example. This works fine for dead storage, but makes more interesting queries difficult.  Also, data dependencies are difficult to maintain. 
 
