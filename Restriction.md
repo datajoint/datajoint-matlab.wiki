@@ -70,7 +70,7 @@ rel = common.Animal & (psy.Session | common.TpSession)
 ```
 will describe all animals that have participated in a psychophysics session or a two-photon session or both, which is logically equivalent to 
 ```
-rel = common.Animal - (common.Animal & psy.Session & common.TpSession)
+rel = common.Animal - (common.Animal - psy.Session - common.TpSession)
 ```
 
 Another example:
