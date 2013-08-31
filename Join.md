@@ -13,9 +13,9 @@ Any attribute that is in the primary key of either `A` or `B` is included in the
 
 For example
 ```
-tp.Cells * common.Session
+cells = tp.Cells * common.Session
 ```
-adds the attributes of `common.Session` to the dependent table `tp.Cells`.
+creates the relation `cells` with the attributes of both `common.Session` and `tp.Cells` in matching tuples.
 
 
 For more detail see
