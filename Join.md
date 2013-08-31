@@ -1,5 +1,23 @@
 The [natural join](http://en.wikipedia.org/wiki/Relational_algebra#Natural_join_.28.E2.8B.88.29) operator between two relvars is implemented using the times operator `*`.
 
+```
+A*B
+```
+contains all fields in both `A` and `B`. The tuples of `A*B` contain the Cartesian product (all possible pairs) of tuples in `A` and `B` but keeps only those that match. Matching tuples are those in which identically named attributes have equal values.
+
+In DataJoint schemas, primary key attributes of related tables share attribute names. Thus in most cases, joins are performed on primary keys. 
+
+A powerful way to control the result of the join operator is by renaming the attributes of one or both arguments.
+
+Any attribute that is in the primary key of either `A` or `B` is included in the primary key of `A*B`.
+
+For example
+```
+tp.Cells * common.Session
+```
+adds the attributes of `common.Session` to the dependent table `tp.Cells`.
+
+
 For more detail see
 ```
 doc dj.Relvar/mtimes
