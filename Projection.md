@@ -43,12 +43,13 @@ The resulting relation P will have the same primary key as R and a new attribute
 For example, 
 ```
 P=pro(P,Q,'*','count(*)−>n')
-``` keeps all the old attributes of P and adds the new computed attribute n containing the number of matching tuples in Q for each tuple in P. 
+```
+keeps all the old attributes of P and adds the new computed attribute n containing the number of matching tuples in Q for each tuple in P. 
 
 Another example, 
 ```
 P=pro(R,Q,'avg(pvalue<0.05)−>frac_significant')
-``` 
+```
 creates the relation P containing the fraction of tuples in Q whose attribute `pvalue` is less than 0.05 for every matching tuple in R.
 
 Another example
