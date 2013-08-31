@@ -6,8 +6,9 @@ DataJoint supports the following datatypes. Use the smallest most restrictive da
  * `time`: time as `'HH:MM:SS'`. 
  * `timestamp`: Date and time to the second as `'YYYY-MM-DD HH:MM:SS'`.  The default value may be set to `CURRENT_TIMESTAMP`.
  * `varchar(N)`:  a text string of arbitrary length up to *N* characters that takes *N+1* or *N+2* bytes of storage.
- * `float`:  a single-precision floating-point number.  Takes 4 bytes.  Single precision is sufficient for many measurements.
- * `double`:  a double-precision floating-point number. Takes 8 bytes.  
+ * `float`:  a single-precision floating-point number.  Takes 4 bytes.  Single precision is sufficient for many measurements.  
+ * `double`:  a double-precision floating-point number. Takes 8 bytes. Because equality comparisons are error-prone, neither `float` nor `double` should be used in [[primary keys]]. 
+ * `decimal(N,F)`:  a fixed-point number with _N_ total decimal digits and _F_ fractional digits. This datatype is well suited to represent numbers whose magnitude is well defined and does not warrant the use of floating-point representation or requires precise decimal representations (e.g. dollars and cents). Because of its well-defined precision, `decimal` values can be used in equality comparison and be included in [[primary keys]].
  * `tinyint`: an 8-bit integer number, ranging from -128 to 127.  
  * `tinyint unsigned`: an 8-bit integer number, ranging from 0 to 255.
  * `smallint`: a 16-bit integer number, ranging from -32,768 to 32,767.
@@ -18,7 +19,6 @@ DataJoint supports the following datatypes. Use the smallest most restrictive da
 
 ## Less common (but supported)
  * `char(N)`:  a character string that takes exactly _N_ characters of storage (but can be shorter).
- * `decimal(N,F)`:  a fixed-point number with _N_ total decimal digits and _F_ fractional digits. This datatype is well suited to represent numbers whose magnitude is well defined and does not warrant the use of floating-point representation or requires precise decimal representations (e.g. dollars and cents).
  * `decimal(N,F) unsigned`: same as `decimal`, but limited to nonnegative values. 
  * `mediumint` a 23-bit integer number, ranging from -8,388,608 to 8,388,607.  
  * `mediumint unsigned`: a 24-bit positive integer, ranging from 0 to 16,777,216.
