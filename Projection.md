@@ -34,7 +34,7 @@ deepScans = pro(common.TpScans,'*','z−surfz −> depth') & `depth > 250'
 adds the new field `depth` to `common.TpScans`, which is computed as the difference of fields `z` and `surfz`. The relation is then restricted to depths greater than 250 to select the deep scans.
 
 ## aggregate
-Another form of the projection operator takes two relations as input and allows adding summary computations on tuples in the second relation as attributes of the first relation. In this case, `pro` takes two relvars as arguments and the expression can include the aggregation functions `count()`, `count(distinct ...)`, `avg()`, `max()`, `min()`, `sum()`, `variance()`, and `std()`.
+Another form of the projection operator takes two relations as input and allows adding summary computations on tuples in the second relation as attributes of the first relation. In this case, `pro` takes two relvars as arguments and the expression can include the [aggregation functions](http://dev.mysql.com/doc/refman/5.6/en/group-by-functions.html) `count()`, `count(distinct ...)`, `avg()`, `max()`, `min()`, `sum()`, `variance()`, and `std()`.
 ```
 P=pro(R,Q,'summary_expression−>attr1',..)
 ```
