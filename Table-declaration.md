@@ -1,6 +1,6 @@
 In DataJoint, table declarations must be provided in the first percent-brace comment block of their [[base relvars]]. This section describes the syntax of table declaration within these blocks.
 
-For examples, review some classes in the schemas `common`, `psy`, `opt`, or `tp` in the [commons repository](https://github.com/dimitri-yatsenko/commons).
+For examples, review some classes in the schemas `common`, `psy`, `opt`, or `tp` in the [commons repository](https://github.com/atlab/commons).
 
 First, all blank lines are ignored. 
 
