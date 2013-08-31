@@ -2,7 +2,7 @@ To configure a table to be populated automatically, its base relvar class defini
 
 1. inherit from class `dj.AutoPopulate`
 2. define the property `popRel` (populate relation)
-3. define the public method `makeTuples(self, key)`
+3. define the protected method `makeTuples(self, key)`
 
 For example the automatically populated table `tp.Align` has the following definition:
 
