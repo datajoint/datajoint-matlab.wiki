@@ -1,10 +1,13 @@
-DataJoint for MATLAB is a high-level programming interface for relational databases designed to support data processing chains in science labs. It was developed by Dimitri Yatsenko in [Andreas Tolias' Lab](http://toliaslab.org) for the distributed processing and management of large volumes of data streaming from regular experiments. 
+DataJoint for MATLAB is a high-level programming interface for relational databases designed to support data processing chains in science labs. DataJoint is built on the foundation of the relational data model and prescribes a consistent method for organizing, populating, and querying data.
 
-DataJoint is built on the foundation of the relational data model and prescribes a consistent method for organizing, populating, and querying data.
+DataJoint was initially developed in 2009 by Dimitri Yatsenko in [Andreas Tolias' Lab](http://toliaslab.org) for the distributed processing and management of large volumes of data streaming from regular experiments. Starting in 2011, DataJoint has been available as an open-source project adopted by other labs and improved through contributions from several developers.
 
-# License
-DataJoint is free software distributed under the [MIT License](http://opensource.org/licenses/mit-license.php/). We also request that any use of DataJoint leading to a publication will be acknowledged in the publication.
+## License
+DataJoint is free software under the [MIT License](http://opensource.org/licenses/mit-license.php/). In addition, we request that any use of DataJoint leading to a publication be acknowledged in the publication.
 
-# Dependencies
+## Dependencies
 * MATLAB R2011a or higher.  Earlier versions can be used with a few modifications. 
 * [mYm library](https://github.com/datajoint/mym) used as the low-level MySQL API.  The original project is at [sourceforge](http://sourceforge.net/projects/mym/) and at [Matlab Central](http://www.mathworks.com/matlabcentral/linkexchange/links/1313-mysql-connector-mym).
+
+## Publications that used DataJoint for data processing
+1. Vaiceliunaite, Agne, Sinem Erisken, Florian Franzen, Steffen Katzner, and Laura Busse. "Spatial integration in mouse primary visual cortex." Journal of neurophysiology (2013). [pubmed 23719206](http://www.ncbi.nlm.nih.gov/pubmed/23719206)
