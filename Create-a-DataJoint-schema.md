@@ -1,7 +1,7 @@
 ### What's a schema?
 A DataJoint project is organized as a dedicated _schema_: a collection of logically related tables hosted on the database server. The word 'schema' is synonymous with 'database' in this context.
 
-On the MATLAB side, each schema has its own _namespace_ or _package_. Here is the [MathWorks page about packages](http://www.mathworks.com/help/techdoc/matlab_oop/brfynt_-1.html).
+On the MATLAB side, each schema has its own _namespace_ or _package_. Here is the [MathWorks page about packages](http://www.mathworks.com/help/matlab/matlab_oop/scoping-classes-with-packages.html).
 
 A _DataJoint schema_ is the pairing of a MySQL schema and MATLAB package. Therefore, by _schema_ we will often mean such a pairing and not just the database.
 
