@@ -1,13 +1,32 @@
-### have a database administrator?
+### Have a database administrator?
 If your system administrator is kind enough to set up and administer a MySQL server for you, kindly request an account, a user name, and schemas to host your project.
 
-### or a set up your own MySQL server
-You can also set up a server on your own.  There are multiple resources on line describing the installation process in detail and I will not attempt to reproduce the here. The easiest way is to use an installation package that installs the entire bundle of software required to run a MySQL server.  For examples, the [MAMP](http://www.mamp.info) package for MacOS X installs the Apache server, MySQL server, and PHP as a stand-alone application and immediately launches the server. 
+### Or set up your own MySQL server
+You can also set up a server on your own.  There are multiple resources online describing the installation process in detail and I will not attempt to reproduce them here. The easiest way is to use an installation package that installs the entire bundle of software required to run a MySQL server.  For example, the [MAMP](http://www.mamp.info) package for MacOS X installs Apache server, MySQL server, and PHP as a stand-alone application and immediately launches the server. 
+#### A basic MySQL server configuration file
+Upon installation, you will need to update the server configuration file (usually `my.cnf` or `my.ini`)  to accommodate large data packages that you will be sending and receiving from the server. Here is a minimal configuration file:
 
-Upon installation, you will need to update the server configuration file (usually `my.cnf` or `my.ini`)  to accommodate large data packages that you will be sending and receiving from the server.
+```bash
+[mysqld]
+max_allowed_packet=512M
+innodb_log_file_size=2G
+innodb_buffer_pool_size=4G
 
-Here is the configuration file `/Applications/MAMP/conf/my.cnf` from my current server on MacOS X, which was installed using MAMP.
+innodb_log_buffer_size=8M
+innodb_file_per_table
+log-bin=mysqllog
 ```
+* `max_allowed_packet` is adjusted to allow for the storage of tuples with large blobs of Matlab data. Increase further if you expect to store even more than 512 MiB in a tuple.
+* `innodb_log_file_size` is set to a small multiple of `max_allowed_packet` as InnoDB expects several rows to fit into its log. If this value is set too small, errors will appear in the MySQL log upon insertion of large tuples.
+* `innodb_buffer_pool_size` determines how much RAM the InnoDB storage engine can use to cache data. Data in the cache can be accessed more rapidly than data on disk. On dedicated MySQL servers you can set this value to a significant fraction of your total RAM. Otherwise, set the value based on available RAM and the needs of other processes on the server
+* `innodb_log_buffer_size` is increased slightly to reduce the number of disk I/O operations when data is inserted into tables
+* `innodb_file_per_table` splits the tablespace across multiple files. This allows disk space to be reclaimed after data is deleted from tables.
+* `log-bin=mysqllog`: Binary logging is enabled because it facilitates efficient incremental backups of the database. Change the filename after the equal sign to your liking.
+
+#### An advanced configuration example
+Here is a more complex configuration file with lots of tuning parameters taken from a production server installed using MAMP.
+
+```bash
 # Example MySQL config file for very large systems.
 #
 # This is for a large system with memory of 1G-2G where the system runs mainly
