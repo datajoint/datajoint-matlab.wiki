@@ -10,4 +10,4 @@ DataJoint is free software under the [MIT License](http://opensource.org/license
 * [mYm library](https://github.com/datajoint/mym) used as the low-level MySQL API.  The original project is at [sourceforge](http://sourceforge.net/projects/mym/) and at [Matlab Central](http://www.mathworks.com/matlabcentral/linkexchange/links/1313-mysql-connector-mym).
 
 ## Publications that used DataJoint for data processing
-1. Vaiceliunaite, Agne, Sinem Erisken, Florian Franzen, Steffen Katzner, and Laura Busse. "Spatial integration in mouse primary visual cortex." Journal of neurophysiology (2013). [pubmed 23719206](http://www.ncbi.nlm.nih.gov/pubmed/23719206)
+1. Vaiceliunaite, Agne, Sinem Erisken, Florian Franzen, Steffen Katzner, and Laura Busse. "Spatial integration in mouse primary visual cortex." _Journal of Neurophysiology_ (2013). [pubmed 23719206](http://www.ncbi.nlm.nih.gov/pubmed/23719206)
