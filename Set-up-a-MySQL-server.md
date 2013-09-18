@@ -9,11 +9,13 @@ Upon installation, you will need to update the server configuration file (usuall
 ```bash
 [mysqld]
 max_allowed_packet=512M
+
 innodb_log_file_size=2G
 innodb_buffer_pool_size=4G
-
 innodb_log_buffer_size=8M
 innodb_file_per_table
+innodb_stats_on_metadata=0
+
 log-bin=mysqllog
 ```
 * `max_allowed_packet` is adjusted to allow for the storage of tuples with large blobs of Matlab data. Increase further if you expect to store even more than 512 MiB in a tuple.
@@ -21,6 +23,7 @@ log-bin=mysqllog
 * `innodb_buffer_pool_size` determines how much RAM the InnoDB storage engine can use to cache data. Data in the cache can be accessed more rapidly than data on disk. On dedicated MySQL servers you can set this value to a significant fraction of your total RAM. Otherwise, set the value based on available RAM and the needs of other processes on the server
 * `innodb_log_buffer_size` is increased slightly to reduce the number of disk I/O operations when data is inserted into tables
 * `innodb_file_per_table` splits the tablespace across multiple files. This allows disk space to be reclaimed after data is deleted from tables.
+* `innodb_stats_on_metadata=0` accelerates queries of MySQL's `INFORMATION_SCHEMA` tables. These are used by DataJoint to discover dependencies between tables.
 * `log-bin=mysqllog`: Binary logging is enabled because it facilitates efficient incremental backups of the database. Change the filename after the equal sign to your liking.
 
 #### An advanced configuration example
@@ -85,6 +88,7 @@ innodb_read_io_threads=16
 innodb_write_io_threads=16
 innodb_max_dirty_pages_pct=90
 innodb_thread_concurrency=10
+innodb_stats_on_metadata=0
 max_allowed_packet=1024M
 interactive_timeout=12600
 wait_timeout=20600
