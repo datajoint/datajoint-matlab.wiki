@@ -9,7 +9,7 @@ Foreign keys create a dependency hierarchy which is reflected by the [[entity re
 Example
 ----------
 For example, table [`common.TpScan`](http://github.com/atlab/commons/blob/master/schemas/+common/TpScan.m) references table [`common.TpSession`](http://github.com/atlab/commons/blob/master/schemas/+common/TpSession.m). 
-The line `-> common.TpSession` in the declaration of `common.TpSession` creates the foreign key constraint. 
+The line `-> common.TpSession` in the declaration of `common.TpScan` creates the foreign key constraint. 
 
 Effects
 ------
