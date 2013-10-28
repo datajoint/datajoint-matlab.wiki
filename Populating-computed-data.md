@@ -31,7 +31,7 @@ classdef Align < dj.Relvar & dj.AutoPopulate
             % compute the required fields here
             key.extra_field1 = ....
             key.extra_field2 = ...
-            self.insert(key);
+            self.insert(key)
         end 
    end
 end
