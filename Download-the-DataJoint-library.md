@@ -1,9 +1,9 @@
 1. Download the [latest release of DataJoint](https://github.com/datajoint/datajoint-matlab/releases)
-1. Edit [`startup.m`](http://www.mathworks.com/help/matlab/ref/startup.html) to add the datajoint directory to the search path and execute `<datajoint path>/mym/mySetup.m`.
+1. Edit [`startup.m`](http://www.mathworks.com/help/matlab/ref/startup.html) to add the datajoint directory to the search path and execute `<datajoint-path>/mym/mySetup.m`.
 ```
 % startup.m
 addpath <datajoint path>
-run <datajoint_path>/mym/mymSetup
+run <datajoint-path>/mym/mymSetup
 ```
 At the MATLAB command prompt, test that DataJoint and mym are on your path:
 ```
