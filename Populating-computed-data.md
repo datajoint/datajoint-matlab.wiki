@@ -1,6 +1,10 @@
-Computing new data in DataJoint is a form of the [extend operator](https://github.com/datajoint/datajoint-matlab/wiki/Projection#extend): an existing relation is extended to include new computed attributes. The existing relation will here will be called the *populate relation* or `popRel`. The extended relation is then stored in a new computed table.
+Computing new data in DataJoint is a form of the [extend operator](https://github.com/datajoint/datajoint-matlab/wiki/Projection#extend): an existing relation is extended to include new computed attributes. The existing relation will here will be called the *populate relation* or `popRel`. The extended relation is then stored in a new computed table with a corresponding Matlab class.
 
-To configure a table to be populated automatically, its base relvar class definition must have three additional features:
+Creating a computed table
+-----
+You may use the `dj.new` utility to create a new computed class or create on manually.
+
+To configure a table to be populated automatically, its class must have three additional features:
 
 1. inherit from class `dj.AutoPopulate`
 2. define the constant property `popRel` (populate relation)
