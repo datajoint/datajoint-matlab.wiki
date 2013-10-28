@@ -8,5 +8,7 @@ run <datajoint_path>/mym/mymSetup
 At the MATLAB command prompt, test that DataJoint and mym are on your path:
 ```
 >> mym version
+mYm version 2.6.8
 >> which dj.conn
+/<datajoint-path>/+dj/conn.m 
 ```
