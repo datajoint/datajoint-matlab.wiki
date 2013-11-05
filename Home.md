@@ -11,3 +11,4 @@ DataJoint is free software under the [MIT License](http://opensource.org/license
 
 ## Publications that used DataJoint for data processing
 1. Vaiceliunaite, Agne, Sinem Erisken, Florian Franzen, Steffen Katzner, and Laura Busse. "Spatial integration in mouse primary visual cortex." _Journal of Neurophysiology_ (2013). [pubmed 23719206](http://www.ncbi.nlm.nih.gov/pubmed/23719206)
+1. Cotton, R. James, Emmanouil Froudarakis, Patrick Storer, Peter Saggau, and Andreas S. Tolias. "Three-dimensional mapping of microcircuit correlation structure." _Frontiers in neural circuits_ 7 (2013). [pubmed 24133414](http://www.ncbi.nlm.nih.gov/pubmed/24133414)
