@@ -7,6 +7,7 @@
 * [[set up a MySQL server]]
 * [[download the DataJoint library]]
 * [[create a DataJoint schema]]
+* [[floating point mutations]]
 
 ## Data definition
 * [[base relvars]]
