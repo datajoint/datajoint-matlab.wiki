@@ -50,5 +50,16 @@ When the special value of `null` is specified as the default, the the attribute 
 
 The special value `CURRENT_TIMESTAMP` can be used as the default of `timestamp` fields, which is commonly used to timestamp the data.
 
+## secondary indices
+
+You can add secondary (unique) indices to the end of your table declaration:
+```
++++
+INDEX(attribute1)
+INDEX(attribute1,attribute2,attribute3)
+UNIQUE INDEX(attribute1)
+UNIQUE INDEX(attribute1,attribute2,attribute3)
+```
+
 ## examples
 Review examples of table declarations in the base relvars in the [commons repository](https://github.com/atlab/commons/tree/master/schemas).
