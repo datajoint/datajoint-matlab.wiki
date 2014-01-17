@@ -7,6 +7,9 @@ Once a table has been declared and populated, it is still possible to change the
   dj.Table/addForeignKey
   dj.Table/dropForeignKey
 
+  dj.Table/addIndex
+  dj.Table/dropIndex
+
   dj.Table/setTableComment
 ```
 
