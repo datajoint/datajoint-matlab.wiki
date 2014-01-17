@@ -7,7 +7,7 @@ To view the diagram of the immediate neighborhood of a single [base relvar](base
 ```
 >> erd <package>.<ClassName>
 ```
-Since the ERD is a directed acyclic graph, all dependencies point upward and arrowheads are omitted. The font color indicates the tier of each table (<font color=gray>lookup</font>, <font color=green>manual</font>, <font color=blue>imported</font>, and <font color=red>computed</font>). And the asterisk * indicates a subtable. Solid edges indicate [[hiearchical dependencies]] and dashed edges indicate [[non-hierarchical dependencies]].
+Since the ERD is a directed acyclic graph, all dependencies point upward and arrowheads are omitted. The font color indicates the tier of each table (<font color=gray>lookup</font>, <font color=green>manual</font>, <font color=blue>imported</font>, and <font color=red>computed</font>). And the asterisk * indicates a subtable. Solid edges indicate [[hierarchical dependencies]] and dashed edges indicate [[non-hierarchical dependencies]].
 
 ## Examples
-Review ERDs for the schemas in the [commons repository](https://github.com/atlab/commons)
+Review ERDs for the schemas in the [sessions repository](https://github.com/atlab/sessions)
