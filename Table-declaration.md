@@ -1,6 +1,6 @@
 In DataJoint, table declarations must be provided in the first percent-brace comment block of their [[base relvars]]. This section describes the syntax of table declaration within these blocks.
 
-For examples, review some classes in the schemas `common`, `psy`, `opt`, or `tp` in the [commons repository](https://github.com/atlab/commons).
+For examples, review some classes in the schemas `acq`, `ephys`, or `aod` in the [sessions repository](https://github.com/atlab/sessions).
 
 First, all blank lines are ignored. 
 
@@ -17,7 +17,7 @@ The table name must match the class name.
 Finally the comment is an arbitrary string describing the purpose of the table.  The comment should not contain any double quotes `"`
 
 ## primary key  
-The rest of the of the declaration defines table attributes.  The declaration is separated into two parts by a line that starts with at least three minuses `"---"`. All attributes above the separator make up the [primary key](primary keys).  The attributes below the line define regular subordinate attributes.
+The rest of the declaration defines table attributes. The declaration is separated into two parts by a line that starts with at least three minuses `---`. All attributes above the separator make up the [primary key](primary keys). The attributes below the line define regular subordinate attributes.
 
 ## foreign keys 
 Foreign keys are declared by including the line  
@@ -62,4 +62,4 @@ UNIQUE INDEX(attribute1,attribute2,attribute3)
 ```
 
 ## examples
-Review examples of table declarations in the base relvars in the [commons repository](https://github.com/atlab/commons/tree/master/schemas).
+Review examples of table declarations in the base relvars in the [sessions repository](https://github.com/atlab/sessions/tree/master/schemas).
