@@ -20,11 +20,6 @@ tp.Test (manual) # my newest table
 %}
 
 classdef Test < dj.Relvar
-
-    properties(Constant)
-        table = dj.Table('tp.Test')
-    end
-    
 end
 ```
 
