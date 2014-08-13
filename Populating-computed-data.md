@@ -18,9 +18,8 @@ For example the automatically populated table `tp.Align` has the following defin
 %}
 
 classdef Align < dj.Relvar & dj.AutoPopulate
-    properties(Constant)
-        table = dj.Table('tp.Align')
-        popRel = common.TpScan
+    properties
+1.         popRel = common.TpScan
     end
     
     methods (Access = protected)   
