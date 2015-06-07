@@ -20,7 +20,7 @@ Now let's set up a MATLAB package to work with your schema.  For example, imagin
 
 1. create the package directory, which must start with a plus sign. For example, `+tp` for our two-photon schema.
 2. In the package directory, create the function `getSchema` to return the schema object. Use the following template replacing `two_photon` and `tp` with your database and package, respectively.
-```
+```matlab
 % +tp/getSchema.m - link package 'tp' to database 'two-photon'
 function obj = getSchema
 persistent SCHEMA
@@ -34,7 +34,7 @@ end
 If your project spans multiple schemas, you may wish to load the related schemas when this schema is loaded. This is not strictly necessary, but is helpful for proper display of related tables in ERDs and for the complete display of relevant tables in the parent choice dialog for table creation. 
 
 When your project spans multiple schemas, the dependencies between these schemas must form a directed acyclic graph, so that _parent schemas_ and _child schemas_ are distinguished. To avoid infinite recursion, the parent schemas must be registered immediately before the instantiation of the schema object whereas child schemas must be instantiated immediately after.  For example, if our schema `tp` references tables in schemas (or their MATLAB packages to be precise) `common` and `psy`, the `getSchema` function will be:
-```
+```matlab
 % +tp/getSchema.m - link package 'tp' to database 'two-photon'
 function obj = getSchema
 persistent SCHEMA
