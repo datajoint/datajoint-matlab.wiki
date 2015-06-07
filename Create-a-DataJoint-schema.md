@@ -7,8 +7,15 @@ A _DataJoint schema_ is the pairing of a MySQL schema and MATLAB package. Theref
 
 DataJoint easily supports projects that span multiple schemas. For example, it is very convenient to set up a common schema for the acquisition and pre-processing of data while data analysis may be performed in separate schemas.
 
+## dj.createSchema ##
+Use the command 
+```matlab
+dj.createSchema
+```
+and it will interactively walk you through the steps of creating a new schema. This will create the package directory with the file `getSchema.m` defining the connection information. 
 
-### Link the database with its MATLAB package
+You can also do this by hand: 
+
 Now let's set up a MATLAB package to work with your schema.  For example, imagine that we have just created a schema called 'two_photon' and we name its MATLAB package 'tp'.  
 
 1. create the package directory, which must start with a plus sign. For example, `+tp` for our two-photon schema.
