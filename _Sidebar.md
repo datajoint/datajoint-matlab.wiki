@@ -6,7 +6,7 @@
 ## Setting up
 * [[set up a MySQL server]]
 * [[download the DataJoint library]]
-* [[https://github.com/datajoint/datajoint-matlab/wiki/Set-user-credentials]]
+* [[Set user credentials]]
 * [[create a DataJoint schema]]
 * [[floating point mutations]]
 
