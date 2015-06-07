@@ -14,7 +14,7 @@ dj.createSchema
 ```
 and it will interactively walk you through the steps of creating a new schema. This will create the package directory with the file `getSchema.m` defining the connection information. 
 
-You can also do this by hand: 
+You can also create the schema by hand without using `dj.createSchema`:
 
 Now let's set up a MATLAB package to work with your schema.  For example, imagine that we have just created a schema called 'two_photon' and we name its MATLAB package 'tp'.  
 
