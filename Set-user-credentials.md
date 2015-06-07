@@ -1,7 +1,7 @@
 ### Set your user credentials 
 Ask your database administrator to open a database server account for you and grant you all privileges to schemas that begin with your username, followed by an underscore in addition to common schemas shared by multiple users.
 
-If you user name is 'fred', your administrate will run this command 
+If you user name is 'fred', your database administrator will run this command 
 ```SQL
 grant all privileges on `fred_\%`.* to 'fred'@'%';
 ```
