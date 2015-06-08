@@ -3,7 +3,7 @@ Ask your database administrator to open a database server account for you and gr
 
 If you user name is 'fred', your database administrator will run this command 
 ```SQL
-grant all privileges on `fred_\%`.* to 'fred'@'%';
+grant all privileges on `fred\_%`.* to 'fred'@'%';
 ```
 
 ### Specify the connection information
