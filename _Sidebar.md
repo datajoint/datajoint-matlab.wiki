@@ -6,7 +6,7 @@
 ## Setting up
 * [[set up a MySQL server]]
 * [[download the DataJoint library]]
-* [[set user credentials]]
+* [[configure connection]]
 * [[create a DataJoint schema]]
 * [[floating point mutations]]
 
