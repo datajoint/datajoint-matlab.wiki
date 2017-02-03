@@ -1,3 +1,6 @@
+This wiki is outdated.
+In Feb 2017, we are consolidating the updated documentation at https://github.io/datajoint/wiki/wiki
+
 ## Overview
 * [[how is DataJoint different?]]
 * [[the relational data model]]
